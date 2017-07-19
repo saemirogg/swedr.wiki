@@ -67,11 +67,16 @@ You can add python packages, but also binaries, such as R, Octave and Julia to t
 
     conda install -n my_env r-essentials
 
+### R
+
+Currently, you can use the R-package that is available through anaconda, and 
+through yum package manager.
+
 Any packages for R that are installed using conda will only be available within
 the environment they were created in. You can also install packages from within
 R. These will be installed into your home folder.
 
-Additionally, the R (yum) kernel is not installed using anaconda. To install packages
+The R (yum) kernel is not installed using anaconda. To install packages
 in this kernel, always use the R way (i.e. install.packages("your-package")).
 
 If you are having issues installing R-packages, try installing it using the terminal 
