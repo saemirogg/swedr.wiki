@@ -25,7 +25,7 @@ Select [new] and then [terminal].
 
 __Step 2:__ Setup conda environment.
 
-To prepare your system so you can use the anaconda environment add the path to .bashrc. Type:
+To prepare your system, so you can use the anaconda environment, add the path to .bashrc. Type:
 
     nano ~/.bashrc
 
