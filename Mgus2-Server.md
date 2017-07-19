@@ -5,9 +5,8 @@ Prepare your environment on the server.
 
 The server is equipped with an anaconda3 install. Other kernels than Python 3
 that can be accessed are R, python 2.7 (py27), Octave, bash and Julia. You
-can create your own environment with your own packages, as required. These
-environments will be automatically available when opening a notebook from
-Jupyterhub. This manual explains the steps to do all these things.
+can create your own environment with your own packages, as required. 
+This manual explains the steps to do all these things.
 
 __Step 1:__ Login to your bash shell.
 
