@@ -50,7 +50,7 @@ Before doing so, you may want to add the following "channels", to increase the n
 
     conda config --add channels r conda-forge
 
-You can create an environment called "my_env" using the following command:
+You can create an environment called "my_env", or a more descriptive name, using the following command:
 
     # Create environment
     conda create -n my_env python=3
@@ -58,10 +58,10 @@ You can create an environment called "my_env" using the following command:
     # Make environment show up in notebook    
     source activate my_env
     conda install ipykernel
-    python -m ipykernel install --user    
+    python -m ipykernel install --user --name my_env
     source deactivate
 
-This will create an environment with a python 3 kernel. Your environment will be stored in your home folder in the folder `~/.conda/envs`.
+This will create an environment using a python 3 kernel. Your environment will be stored in your home folder in the folder `~/.conda/envs`.
 
 You can add python packages, but also binaries, such as R, Octave and Julia to the environment. For example:
 
@@ -69,7 +69,21 @@ You can add python packages, but also binaries, such as R, Octave and Julia to t
 
 Any packages for R that are installed using conda will only be available within
 the environment they were created in. You can also install packages from within
-R. These packages will be available
+R. These will be installed into your home folder.
+
+Additionally, the R (yum) kernel is not installed using anaconda. To install packages
+in this kernel, always use the R way (i.e. install.packages("your-package")).
+
+If you are having issues installing R-packages, try installing it using the terminal 
+first (e.g. using ssh). So, in a terminal or using Putty on Windows, login into your
+account and do the following:
+
+    # Login to your user account:
+    > ssh user:passwd@mgus2.blodskimun.is
+    # Run R
+    > R
+    # Install your package
+    > install.packages("your-package")
 
 ### Jupyterhub
 
